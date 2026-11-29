@@ -264,3 +264,45 @@
  .pricing-list>div{grid-template-columns:25px minmax(0,1fr);gap:8px 10px}
  .pricing-list b{grid-column:2;text-align:left;font-size:8px}
 }
+
+
+/* Mobile readability pass — typography and touch comfort */
+@media (max-width:760px){
+  body{font-size:15px;line-height:1.6}
+  .topline{font-size:10px;letter-spacing:.07em;line-height:1.35}
+  .eyebrow,.side-label{font-size:10px;line-height:1.4;letter-spacing:.11em}
+  .nav-link{font-size:14px;padding:12px 10px}
+  .nav-link span{font-size:10px}
+  .lang{font-size:12px;padding:8px 11px}
+  .social-mini{font-size:12px}
+  .side-note{font-size:10px;line-height:1.5}
+  .hero-description{font-size:15px;line-height:1.7}
+  .hero-bottom{font-size:9px;line-height:1.5;letter-spacing:.08em}
+  .section-heading>p:last-child,.work-heading>p{font-size:14px;line-height:1.75}
+  .direction-top{font-size:10px;line-height:1.5}
+  .mini-sticker{font-size:10px}
+  .direction-bottom p{font-size:12px;line-height:1.5}
+  .project-meta h3{font-size:14px;line-height:1.35}
+  .project-meta p,.project-meta>span{font-size:12px;line-height:1.5}
+  .project-index{font-size:10px;line-height:1.2}
+  .prototype-note{font-size:12px;line-height:1.7}
+  .service-list span{font-size:11px}
+  .service-list h3{font-size:15px;line-height:1.45}
+  .about-copy>p:not(.eyebrow){font-size:15px;line-height:1.75}
+  .contact-description{font-size:15px!important;line-height:1.7!important}
+  .contact-email{font-size:16px;line-height:1.5}
+  .contact-details a{font-size:16px;line-height:1.45}
+  .contact-details small{font-size:10px;line-height:1.4}
+  .footer{font-size:11px;line-height:1.5}
+  .footer>div a{font-size:10px}
+  .filter{font-size:12px;padding:9px 12px}
+  .filter sup{font-size:10px}
+}
+@media(max-width:390px){
+  .section-pad{padding-left:18px;padding-right:18px}
+  .topline{padding-left:18px}
+  .hero-description{font-size:14px}
+  .project-meta{display:block}
+  .project-meta>span{display:block;margin-top:5px}
+  .footer{font-size:10px}
+}
